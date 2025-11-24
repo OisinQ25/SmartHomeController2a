@@ -33,6 +33,12 @@ namespace SmartHomeController
 
         }
 
+        public override void GetStatus()
+        {
+            base.GetStatus();
+            Console.WriteLine("This is a smart thermostat.");
+            Console.WriteLine($"Volume: {Volume}, Play status (Yes or No): {(IsPlaying ? "YES" : "NO")}" );
+        }
 
 
     }

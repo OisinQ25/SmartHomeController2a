@@ -40,7 +40,7 @@ namespace SmartHomeController
             this.DeviceName = deviceName;
             this.Status = false; // default status for a new smart item
 
-        }
+        } 
 
         // Methods to turn all devices on and off
         public void TurnOn()

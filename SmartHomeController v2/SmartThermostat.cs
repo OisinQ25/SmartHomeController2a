@@ -37,7 +37,7 @@ namespace SmartHomeController
         {
             base.GetStatus();
             Console.WriteLine("This is a smart thermostat.");
-            Console.WriteLine($"Current Temperature: {currentTemperature}, target temperature: {targetTemperature}" );
+            Console.WriteLine($"Current Temperature: {currentTemperature}, Target Temperature: {targetTemperature}" );
         }
 
 

@@ -26,7 +26,7 @@ namespace SmartHomeController
             set { targetTemperature = value; }
         }
 
-        public SmartThermostat(double thermostatCurrentTemperature, double thermostatTargetTemperature) 
+        public SmartThermostat(int deviceID, string deviceName, double thermostatCurrentTemperature, double thermostatTargetTemperature) : base(deviceID, deviceName)
         {
             this.CurrentTemperature = thermostatCurrentTemperature;
             this.TargetTemperature = thermostatTargetTemperature;
@@ -37,7 +37,7 @@ namespace SmartHomeController
         {
             base.GetStatus();
             Console.WriteLine("This is a smart thermostat.");
-            Console.WriteLine($"Volume: {Volume}, Play status (Yes or No): {(IsPlaying ? "YES" : "NO")}" );
+            Console.WriteLine($"Current Temperature: {currentTemperature}, target temperature: {targetTemperature}" );
         }
 
 

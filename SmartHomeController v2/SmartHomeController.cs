@@ -10,7 +10,7 @@ public class Program
         SmartThermostat bathroomTheromostat = new SmartThermostat(2, "Bathroom Theromostat", 15.2, 12);
         SmartSpeaker livingRoomSpeaker = new SmartSpeaker(3, "Living Room Speaker", 20);
         SmartSecurityCamera frontDoorCamera = new SmartSecurityCamera(4, "Front Door Camera", "2k");
-
+         
         devices.Add(kitchenLight);
         devices.Add(bathroomTheromostat);
         devices.Add(livingRoomSpeaker);
